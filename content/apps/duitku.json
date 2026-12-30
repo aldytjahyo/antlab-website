@@ -1,1 +1,44 @@
-{"androidMinimal":"Dicek saat rilis","changelog":"","deskripsi":"Pemasukan, pengeluaran, dompet, dan laporan dalam satu aplikasi. Struk belanja terbaca otomatis dengan OCR, lalu Bapak tinggal memeriksa hasilnya.","fitur":[{"gambar":"/assets/duitku/fitur-beranda.webp","judul":"Semua saldo, sekali lihat","teks":"Total saldo, arus masuk dan keluar, serta grafik mingguan."},{"gambar":"/assets/duitku/fitur-transaksi.webp","judul":"Catat transaksi cepat","teks":"Pemasukan, pengeluaran, transfer antar sumber, dan scan dokumen."},{"gambar":"/assets/duitku/fitur-profil.webp","judul":"Profil dan pengaturan","teks":"Tabungan, anggaran, pengingat tagihan, hutang dan piutang."}],"gambarUtama":"/assets/duitku/gambar-utama.webp","ikon":"/assets/duitku/fitur-beranda.webp","kategori":"Keuangan","linkApk":"","nama":"DuitKu","screenshot":["/assets/duitku/layar-beranda.webp","/assets/duitku/layar-transaksi.webp","/assets/duitku/layar-profil.webp"],"sha256":"","slug":"duitku","status":"Segera Dirilis","tagline":"Catat keuangan, scan struk.","tampil":true,"ukuran":"","unggulan":true,"urutan":1,"versi":"Segera dirilis","versionCode":0,"warnaAksen":"#059669","warnaPastel":"#DDF3E7"}
+{
+  "nama": "DuitKu",
+  "slug": "duitku",
+  "tagline": "Catat keuangan, scan struk.",
+  "kategori": "Keuangan",
+  "status": "Segera Dirilis",
+  "tampil": true,
+  "unggulan": true,
+  "urutan": 1,
+  "warnaAksen": "#059669",
+  "warnaPastel": "#DDF3E7",
+  "ikon": "/assets/duitku/fitur-beranda.webp",
+  "gambarUtama": "/assets/duitku/gambar-utama.webp",
+  "deskripsi": "Pemasukan, pengeluaran, dompet, dan laporan dalam satu aplikasi. Struk belanja terbaca otomatis dengan OCR, lalu Bapak tinggal memeriksa hasilnya.",
+  "fitur": [
+    {
+      "gambar": "/assets/duitku/fitur-beranda.webp",
+      "judul": "Semua saldo, sekali lihat",
+      "teks": "Total saldo, arus masuk dan keluar, serta grafik mingguan."
+    },
+    {
+      "gambar": "/assets/duitku/fitur-transaksi.webp",
+      "judul": "Catat transaksi cepat",
+      "teks": "Pemasukan, pengeluaran, transfer antar sumber, dan scan dokumen."
+    },
+    {
+      "gambar": "/assets/duitku/fitur-profil.webp",
+      "judul": "Profil dan pengaturan",
+      "teks": "Tabungan, anggaran, pengingat tagihan, hutang dan piutang."
+    }
+  ],
+  "screenshot": [
+    "/assets/duitku/layar-beranda.webp",
+    "/assets/duitku/layar-transaksi.webp",
+    "/assets/duitku/layar-profil.webp"
+  ],
+  "versi": "1.2.1",
+  "versionCode": 6,
+  "ukuran": "38,79 MB",
+  "androidMinimal": "Dicek saat rilis",
+  "linkApk": "https://github.com/aldytjahyo/DuitKu/releases/download/v1.2.1/DuitKu-1.2.1.apk",
+  "sha256": "6df363d6bf753ed13c6a8eda9302206b0a02ac62c734e2d833a5de5e9dac5815",
+  "changelog": "Hutang & Piutang dirapikan, Scan Pintar disatukan, pembaruan aplikasi dari GitHub Releases."
+}
