@@ -1,0 +1,16 @@
+{
+  "aplikasi": "DuitKu",
+  "versi": "1.1.1",
+  "label": "Peningkatan",
+  "tanggal": "",
+  "ringkasan": "Kalkulator Zakat tiga menu dan logo bank/eWallet asli.",
+  "perubahan": [
+    "Kalkulator Zakat jadi 3 menu: Zakat Penghasilan, Zakat Maal rinci, Zakat Fitrah",
+    "Harga emas satu sumber untuk semua menu zakat, bisa diubah manual atau diperbarui dari internet",
+    "Tambah Sumber Dana: jenis kartu muncul sesudah bank dipilih, biaya admin mengikuti bank dan kartu, tetap bisa diubah manual",
+    "Logo bank dan eWallet asli (SVG) dari katalog idn-finlogos, lisensi CC BY-NC 4.0",
+    "Daftar grup Arisan, Tabungan Bersama, dan Kas Kegiatan tampil satu gaya dengan ringkasan angka penting dan kemajuan",
+    "Tabungan Bersama: rincian transaksi bisa disaring per bulan"
+  ],
+  "urutan": 111
+}

@@ -1,0 +1,176 @@
+# Panel Admin AntLab — Decap CMS
+# Pak Aldy mengedit seluruh isi website dari antlab.my.id/admin (login GitHub).
+# Setiap Publish tersimpan ke repo GitHub ini, lalu Cloudflare Pages
+# menerbitkan ulang website secara otomatis (1-2 menit).
+backend:
+  name: github
+  repo: aldytjahyo/antlab-website
+  branch: main
+  base_url: https://antlab.my.id
+  auth_endpoint: api/auth
+
+site_url: https://antlab.my.id
+display_url: https://antlab.my.id
+locale: id
+
+media_folder: public/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: aplikasi
+    label: Aplikasi
+    label_singular: Aplikasi
+    folder: content/apps
+    create: true
+    format: json
+    slug: "{{slug}}"
+    summary: "{{nama}} — {{status}}"
+    fields:
+      - { label: "Nama aplikasi", name: nama, widget: string }
+      - { label: "Slug (alamat URL, huruf kecil tanpa spasi)", name: slug, widget: string }
+      - { label: "Tagline", name: tagline, widget: string }
+      - { label: "Kategori", name: kategori, widget: select, options: ["Keuangan", "Utilitas", "Produktivitas"] }
+      - { label: "Status", name: status, widget: select, options: ["Rilis Pertama", "Segera Dirilis", "Beta", "Stabil", "Dikerjakan"] }
+      - { label: "Tampil di website", name: tampil, widget: boolean, default: true }
+      - { label: "Aplikasi unggulan", name: unggulan, widget: boolean, default: false }
+      - { label: "Urutan tampil", name: urutan, widget: number, value_type: int, default: 1 }
+      - { label: "Warna aksen", name: warnaAksen, widget: color, default: "#059669" }
+      - { label: "Warna pastel kartu", name: warnaPastel, widget: color, default: "#DDF3E7" }
+      - { label: "Ikon aplikasi", name: ikon, widget: image, required: false }
+      - { label: "Gambar utama (banner detail)", name: gambarUtama, widget: image, required: false }
+      - { label: "Deskripsi singkat", name: deskripsi, widget: text }
+      - label: "Fitur utama"
+        name: fitur
+        widget: list
+        required: false
+        fields:
+          - { label: "Judul fitur", name: judul, widget: string }
+          - { label: "Penjelasan", name: teks, widget: text }
+          - { label: "Gambar fitur", name: gambar, widget: image, required: false }
+      - label: "Screenshot layar"
+        name: screenshot
+        widget: list
+        required: false
+        field: { label: "Gambar screenshot", name: gambar, widget: image }
+      - { label: "Versi (contoh: 1.2.1)", name: versi, widget: string, required: false }
+      - { label: "Version code (angka, untuk cek update)", name: versionCode, widget: number, value_type: int, default: 0 }
+      - { label: "Ukuran file (contoh: 41,9 MB)", name: ukuran, widget: string, required: false }
+      - { label: "Android minimal (contoh: 7.0+)", name: androidMinimal, widget: string, required: false }
+      - { label: "Link download APK (GitHub Releases)", name: linkApk, widget: string, required: false, hint: "Kosongkan bila APK belum terbit, tombol tampil Segera Dirilis." }
+      - { label: "SHA-256 file APK", name: sha256, widget: string, required: false }
+      - { label: "Catatan perubahan (changelog)", name: changelog, widget: text, required: false }
+
+  - name: pengaturan
+    label: Pengaturan Situs
+    files:
+      - label: Pengaturan Situs
+        name: settings
+        file: content/settings.json
+        format: json
+        fields:
+          - { label: "Nama situs", name: siteName, widget: string }
+          - { label: "Alamat situs", name: siteUrl, widget: string }
+          - { label: "Lencana hero", name: badge, widget: string }
+          - { label: "Headline baris 1", name: headline1, widget: string }
+          - { label: "Headline baris 2 (hijau)", name: headline2, widget: string }
+          - { label: "Teks pembuka hero", name: heroLead, widget: text }
+          - { label: "Teks tombol utama", name: ctaPrimary, widget: string }
+          - { label: "Teks tombol kedua", name: ctaSecondary, widget: string }
+          - { label: "Link GitHub", name: githubUrl, widget: string }
+          - label: "Strip berjalan (marquee)"
+            name: marquee
+            widget: list
+            field: { label: "Kata", name: kata, widget: string }
+          - { label: "Kicker katalog", name: katalogKicker, widget: string }
+          - { label: "Judul katalog", name: katalogTitle, widget: string }
+          - { label: "Subjudul katalog", name: katalogSub, widget: string }
+          - { label: "Judul kartu Segera Hadir", name: comingSoonTitle, widget: string }
+          - { label: "Teks kartu Segera Hadir", name: comingSoonText, widget: string }
+          - { label: "Label aplikasi unggulan", name: unggulanLabel, widget: string }
+          - { label: "Kicker update", name: updateKicker, widget: string }
+          - { label: "Judul update terbaru", name: updateTitle, widget: string }
+          - { label: "Subjudul update terbaru", name: updateSub, widget: string }
+          - label: "Bar kepercayaan"
+            name: trustItems
+            widget: list
+            fields:
+              - { label: "Ikon (emoji/simbol)", name: icon, widget: string }
+              - { label: "Judul", name: title, widget: string }
+              - { label: "Teks", name: text, widget: string }
+          - { label: "Slogan footer", name: slogan, widget: string }
+          - { label: "Catatan footer", name: footerNote, widget: string }
+          - { label: "Teks kanan footer", name: footerRight, widget: string }
+          - { label: "Hak cipta", name: copyright, widget: string }
+
+  - name: riwayat-versi
+    label: Riwayat Versi
+    label_singular: Catatan Versi
+    folder: content/updates
+    create: true
+    format: json
+    slug: "{{aplikasi}}-{{versi}}"
+    summary: "{{aplikasi}} v{{versi}} — {{label}}"
+    sortable_fields: [urutan, versi]
+    fields:
+      - { label: "Aplikasi", name: aplikasi, widget: select, options: ["DuitKu", "AntZip", "Telisik"] }
+      - { label: "Versi (contoh 1.2.1)", name: versi, widget: string }
+      - { label: "Label", name: label, widget: select, options: ["Rilis Pertama", "Fitur Baru", "Perbaikan Bug", "Peningkatan", "Beta"] }
+      - { label: "Tanggal rilis (boleh kosong)", name: tanggal, widget: string, required: false }
+      - { label: "Ringkasan singkat (tampil di beranda)", name: ringkasan, widget: text }
+      - label: "Apa yang baru (satu poin per baris daftar)"
+        name: perubahan
+        widget: list
+        field: { label: "Poin perubahan", name: poin, widget: text }
+      - { label: "Urutan tampil (angka besar = paling atas, contoh 121 untuk v1.2.1)", name: urutan, widget: number, value_type: int }
+
+  - name: halaman
+    label: Halaman
+    files:
+      - label: Halaman
+        name: pages
+        file: content/pages.json
+        format: json
+        fields:
+          - label: "Tentang AntLab"
+            name: tentang
+            widget: object
+            fields:
+              - { label: "Kicker", name: kicker, widget: string }
+              - { label: "Judul", name: title, widget: string }
+              - { label: "Teks pembuka", name: lead, widget: text }
+              - label: "Kartu nilai"
+                name: cards
+                widget: list
+                fields:
+                  - { label: "Ikon (emoji)", name: icon, widget: string }
+                  - { label: "Judul", name: title, widget: string }
+                  - { label: "Teks", name: text, widget: text }
+              - { label: "Judul penutup", name: closingTitle, widget: string }
+              - { label: "Teks penutup", name: closingText, widget: string }
+          - label: "Cara Install"
+            name: caraInstall
+            widget: object
+            fields:
+              - { label: "Judul", name: title, widget: string }
+              - { label: "Teks pembuka", name: lead, widget: text }
+              - label: "Langkah-langkah"
+                name: steps
+                widget: list
+                fields:
+                  - { label: "Judul langkah", name: title, widget: string }
+                  - { label: "Penjelasan", name: text, widget: text }
+              - { label: "Judul keamanan", name: securityTitle, widget: string }
+              - { label: "Teks keamanan", name: securityText, widget: text }
+          - label: "Kebijakan Privasi"
+            name: privasi
+            widget: object
+            fields:
+              - { label: "Kicker", name: kicker, widget: string }
+              - { label: "Judul", name: title, widget: string }
+              - { label: "Teks pembuka", name: lead, widget: text }
+              - label: "Bagian-bagian"
+                name: sections
+                widget: list
+                fields:
+                  - { label: "Judul bagian", name: title, widget: string }
+                  - { label: "Isi", name: text, widget: text }

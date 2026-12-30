@@ -1,0 +1,1 @@
+{"description":"Website AntLab (antlab.my.id) — katalog aplikasi Android, diedit lewat Decap CMS di /admin.","name":"antlab-website","private":true,"scripts":{"build":"node build.mjs"},"type":"module","version":"1.0.0"}

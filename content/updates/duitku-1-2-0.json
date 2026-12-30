@@ -1,0 +1,14 @@
+{
+  "aplikasi": "DuitKu",
+  "versi": "1.2.0",
+  "label": "Fitur Baru",
+  "tanggal": "",
+  "ringkasan": "Aset & Kekayaan Bersih, Langganan, dan Asisten AI Scan Pintar BYOK.",
+  "perubahan": [
+    "Menu Aset & Kekayaan Bersih: emas, reksa dana, saham, deposito, timbangan aset lawan utang, riwayat per bulan",
+    "Menu Langganan: total per bulan/tahun, sisa bulan ini, kalender 7 hari, kelompok tanggal/kategori/label, jeda/hapus, transfer terjadwal antar sumber sendiri, pengingat perpanjangan",
+    "Beranda: komposisi saldo dan jatah total anggaran; laju anggaran per kategori; ikon mata Tabungan Bersama sama dengan saklar utama",
+    "Asisten AI Scan Pintar BYOK opsional dengan kunci terenkripsi Android Keystore dan fallback parser offline"
+  ],
+  "urutan": 120
+}

@@ -1,0 +1,11 @@
+{
+  "aplikasi": "DuitKu",
+  "versi": "1.0.0",
+  "label": "Rilis Pertama",
+  "tanggal": "",
+  "ringkasan": "Rilis awal DuitKu.",
+  "perubahan": [
+    "Rilis awal: pencatatan pemasukan/pengeluaran, sumber dana, anggaran, target tabungan, pengingat, gajian, zakat, laporan, arisan, tabungan bersama, dan keamanan PIN"
+  ],
+  "urutan": 100
+}

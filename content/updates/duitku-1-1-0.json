@@ -1,0 +1,19 @@
+{
+  "aplikasi": "DuitKu",
+  "versi": "1.1.0",
+  "label": "Fitur Baru",
+  "tanggal": "",
+  "ringkasan": "Arisan, input suara, transfer, keamanan PIN, dan Kas Kegiatan.",
+  "perubahan": [
+    "Arisan Saya: bulan selesai, jadwal mulai dari bulan mulai, kemajuan setoran di kartu, perbaikan pesan Setoran Saya",
+    "Kelola Arisan: Kas & Kapasitas 2×2, nama langsung berganti, tombol utama Tambah Anggota saat kosong, pemilih tanggal 1–31",
+    "Input suara: kategori dari kata kunci lebih tepat, berhenti otomatis saat hening, tidak memaksa kategori pertama",
+    "Transfer: tukar arah, saldo kedua sumber sesudah transfer, peringatan nominal melebihi saldo, tanda keluar scan bukti diperbaiki",
+    "Laporan bulanan: penjelasan periode gajian, satu daftar kategori, panah periode terbaru dipudarkan",
+    "Beranda: satu saklar mata, urutan kartu bisa diatur, kartu Arisan tampil iuran dan jadwal terdekat, grafik pekan kosong tanpa batang",
+    "Info satu pintu di Profil, latar pop-up buram, status tersimpan otomatis terakhir",
+    "Lupa PIN lewat kata sandi akun, sidik jari opsi pertama, kunci otomatis langsung/1/5/15 menit, PIN salah 3 kali menunggu 30 detik lalu 1 menit lalu 5 menit, isi disembunyikan di daftar aplikasi terakhir",
+    "Kas Kegiatan: amplop kegiatan, rincian transaksi, diskon, pembulatan, talangan, penutupan sisa nol, laporan PDF/WhatsApp"
+  ],
+  "urutan": 110
+}

@@ -1,0 +1,14 @@
+{
+  "aplikasi": "DuitKu",
+  "versi": "1.1.2",
+  "label": "Peningkatan",
+  "tanggal": "",
+  "ringkasan": "Konfirmasi tandai sudah dibayar dan pengingat tiga bagian.",
+  "perubahan": [
+    "Tandai sudah dibayar membuka lembar konfirmasi dulu: nominal fix, sumber dana, tanggal bayar, tombol Batal; nominal terakhir jadi perkiraan awal berikutnya",
+    "Daftar pengingat urut tiga bagian: Segera, Terjadwal (filter kategori), dan Sudah Dibayar; STNK/SIM masuk Segera sejak H-90",
+    "STNK tahunan dan 5 tahunan terhubung: tanggal sama, pilih tahun jatuh, bayar sekali di tahun 5 tahunan, jatuh tempo dari tanggal lama +1/+5 tahun",
+    "Aksi notifikasi tetap idempoten dan tidak memotong saldo tanpa konfirmasi"
+  ],
+  "urutan": 112
+}
